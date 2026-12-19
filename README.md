@@ -12,7 +12,7 @@ pnpm dev          # API :4000 (DB yoksa in-memory + mock Stripe)
 pnpm dev:client   # Storefront :3000 (/api -> :4000 proxyli)
 ```
 
-Test: `curl.exe http://localhost:4000/api/health` → `{"ok":true,...}`
+Test: `curl http://localhost:4000/api/health` → `{"ok":true,...}`
 
 Varsayılan admin (fallback): `admin@amberaura.local / admin1234`
 
